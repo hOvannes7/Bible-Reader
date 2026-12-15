@@ -1,14 +1,18 @@
-# Bible Reader
+<h1 align="center">Bible Reader</h1>
 
-[![Release](https://img.shields.io/github/v/release/hOvannes7/Bible-Reader?style=flat-square)](https://github.com/hOvannes7/Bible-Reader/releases)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
-[![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-0078D6?style=flat-square)](#скачать)
-[![Rust](https://img.shields.io/badge/Rust-stable-orange?style=flat-square)](https://www.rust-lang.org/)
+<p align="center">
+  <a href="https://github.com/hOvannes7/Bible-Reader/releases"><img src="https://img.shields.io/github/v/release/hOvannes7/Bible-Reader?style=flat-square" alt="Release"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="License: MIT"></a>
+  <a href="#скачать"><img src="https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-0078D6?style=flat-square" alt="Platform"></a>
+  <a href="https://www.rust-lang.org/"><img src="https://img.shields.io/badge/Rust-stable-orange?style=flat-square" alt="Rust"></a>
+</p>
 
-Настольная читалка Библии для Windows: пять переводов, локальные тексты, тёмная
-тема и тёплая сепия, встроенный серифный шрифт, полнотекстовый поиск и формат
-данных, который любой может расширить. Сделана на Rust + [egui](https://github.com/emilk/egui)
-(eframe): один exe, без Electron и браузера.
+<p align="center">
+  Настольная читалка Библии для Windows: пять переводов, локальные тексты, тёмная
+  тема и тёплая сепия, встроенный серифный шрифт, полнотекстовый поиск и формат
+  данных, который любой может расширить. Сделана на Rust + <a href="https://github.com/emilk/egui">egui</a>
+  (eframe): один exe, без Electron и браузера.
+</p>
 
 ![Bible Reader — настольная читалка Библии](docs/hero.jpg)
 
@@ -124,8 +128,12 @@ docs/    DATA_FORMAT.md, ADD_TRANSLATION.md, versification.md
   [`docs/versification.md`](docs/versification.md).
 - Аудио не входит в эту версию.
 
-## Лицензия
+<h2 align="center">Лицензия</h2>
 
-Код — MIT ([`LICENSE`](LICENSE)). Шрифт PT Serif — OFL
-([`app/assets/OFL.txt`](app/assets/OFL.txt)). Тексты Писания принадлежат
-azbyka.ru и соответствующим правообладателям и в репозиторий не входят.
+<div align="center">
+
+Код — MIT (<a href="LICENSE">LICENSE</a>).<br>
+Шрифт PT Serif — OFL (<a href="app/assets/OFL.txt">app/assets/OFL.txt</a>).<br>
+Тексты Писания принадлежат azbyka.ru и соответствующим правообладателям и в репозиторий не входят.
+
+</div>
