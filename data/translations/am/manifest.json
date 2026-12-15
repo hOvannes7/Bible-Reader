@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "id": "am",
+  "name": "Армянский (Arm)",
+  "language": "hy",
+  "site_code": "am",
+  "direction": "ltr",
+  "source": "https://azbyka.ru/biblia/?am",
+  "ot_code": "am",
+  "nt_code": "am"
+}

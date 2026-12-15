@@ -1,0 +1,23 @@
+[package]
+name = "bible-reader"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "GUI-читалка Библии в нескольких переводах"
+
+[[bin]]
+name = "bible-reader"
+path = "src/main.rs"
+
+[dependencies]
+bible-core = { path = "../core" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+eframe = { version = "0.29", default-features = false, features = ["glow", "default_fonts", "persistence"] }
+egui = "0.29"
+directories = "5"
+unicode-normalization = "0.1"
+image = { version = "0.25", default-features = false, features = ["ico"] }
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.52", features = ["Win32_UI_WindowsAndMessaging", "Win32_UI_Input_KeyboardAndMouse", "Win32_Foundation"] }

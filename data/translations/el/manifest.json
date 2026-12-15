@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "id": "el",
+  "name": "Греческий (LXX, Rahlfs / NT Byz)",
+  "language": "el",
+  "site_code": "el-r",
+  "direction": "ltr",
+  "source": "https://azbyka.ru/biblia/?el-r",
+  "ot_code": "el-r",
+  "nt_code": "g"
+}

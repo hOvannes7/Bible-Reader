@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "id": "en",
+  "name": "Английский (NKJV)",
+  "language": "en",
+  "site_code": "a",
+  "direction": "ltr",
+  "source": "https://azbyka.ru/biblia/?a",
+  "ot_code": "a",
+  "nt_code": "a"
+}

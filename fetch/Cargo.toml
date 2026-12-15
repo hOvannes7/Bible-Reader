@@ -1,0 +1,15 @@
+[package]
+name = "bible-fetch"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "CLI: скачивает книги Библии с azbyka.ru в локальное хранилище"
+
+[[bin]]
+name = "bible-fetch"
+path = "src/main.rs"
+
+[dependencies]
+bible-core = { path = "../core" }
+serde = { workspace = true }
+serde_json = { workspace = true }

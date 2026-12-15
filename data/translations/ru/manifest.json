@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "id": "ru",
+  "name": "Русский (Синодальный)",
+  "language": "ru",
+  "site_code": "r",
+  "direction": "ltr",
+  "source": "https://azbyka.ru/biblia/?r",
+  "ot_code": "r",
+  "nt_code": "r"
+}

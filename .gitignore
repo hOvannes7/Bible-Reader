@@ -1,0 +1,17 @@
+# Rust
+/target/
+
+# Сырой HTML-кэш загрузчика (azbyka.ru)
+/cache/
+
+# Скачанные тексты и поисковый индекс — восстанавливаются через `bible-fetch`.
+# В репозитории остаются только manifest.json переводов.
+/data/translations/*/books/
+/data/translations/index.json
+
+# Локальные архивы и сборки
+/dist/
+*.zip
+
+# Внутренние заметки
+/HANDOFF.md

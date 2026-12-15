@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "id": "zh",
+  "name": "Китайский (和合本)",
+  "language": "zh",
+  "site_code": "chn",
+  "direction": "ltr",
+  "source": "https://azbyka.ru/biblia/?chn",
+  "ot_code": "chn",
+  "nt_code": "chn"
+}
