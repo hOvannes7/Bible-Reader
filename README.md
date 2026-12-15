@@ -128,7 +128,7 @@ docs/    DATA_FORMAT.md, ADD_TRANSLATION.md, versification.md
   [`docs/versification.md`](docs/versification.md).
 - Аудио не входит в эту версию.
 
-<h2 align="center">Лицензия</h2>
+## Лицензия
 
 <div align="center">
 
